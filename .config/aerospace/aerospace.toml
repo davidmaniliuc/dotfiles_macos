@@ -106,7 +106,7 @@ if.app-id = 'net.imput.helium'
 run = 'move-node-to-workspace 2'
 
 [[on-window-detected]]
-if.app-id = 'dev.serafim.fast'
+if.app-id = 'studio.lustral.browser'
 run = 'move-node-to-workspace 2'
 
 [[on-window-detected]]
