@@ -60,3 +60,5 @@ source "/Users/david/.zsh-fzf-tab/fzf-tab.plugin.zsh"
 # scripts/install-tools.sh: gopls lands in ~/go/bin, ruff and ty in ~/.local/bin.
 # Both Neovim and Claude Code shell out to these, so they belong on the system PATH.
 export PATH="$HOME/go/bin:$HOME/.local/bin:$PATH"
+
+. "$HOME/.config/laravel-cli/env.sh"
