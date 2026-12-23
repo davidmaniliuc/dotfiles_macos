@@ -17,6 +17,7 @@ vim.diagnostic.config {
 vim.lsp.enable {
   'lua_ls',
   'bashls',
+  'blood',
   'gopls',
   'ruff',
   'ty',

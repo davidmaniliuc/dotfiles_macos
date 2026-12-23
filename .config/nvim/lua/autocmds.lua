@@ -31,11 +31,22 @@ vim.api.nvim_create_autocmd('FileChangedShellPost', {
   end,
 })
 
+local ft_tweaks = augroup('ft-tweaks', { clear = true })
+
 vim.api.nvim_create_autocmd('FileType', {
   desc = 'C uses block comments',
-  group = augroup('ft-tweaks', { clear = true }),
+  group = ft_tweaks,
   pattern = 'c',
   callback = function()
     vim.bo.commentstring = '/* %s */'
+  end,
+})
+
+vim.api.nvim_create_autocmd('FileType', {
+  desc = 'Blood uses line comments',
+  group = ft_tweaks,
+  pattern = 'blood',
+  callback = function()
+    vim.bo.commentstring = '// %s'
   end,
 })

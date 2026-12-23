@@ -2,6 +2,7 @@ local ts = require 'nvim-treesitter'
 
 local ensure = {
   'bash',
+  'blood',
   'c',
   'diff',
   'git_config',
@@ -29,6 +30,22 @@ local ensure = {
   'yaml',
   'zig',
 }
+
+-- Blood has an external grammar mirror rather than an upstream nvim-treesitter entry.
+vim.filetype.add { extension = { blood = 'blood' } }
+vim.api.nvim_create_autocmd('User', {
+  group = vim.api.nvim_create_augroup('treesitter-custom-parsers', { clear = true }),
+  pattern = 'TSUpdate',
+  callback = function()
+    require('nvim-treesitter.parsers').blood = {
+      install_info = {
+        url = 'https://github.com/anomalyco/tree-sitter-blood',
+        queries = 'queries',
+      },
+      tier = 2,
+    }
+  end,
+})
 
 local installed = {}
 for _, p in ipairs(require('nvim-treesitter.config').get_installed 'parsers') do

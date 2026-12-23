@@ -17,3 +17,4 @@ rex.bind('cmd+g>l', 'pane.focus.right')
 rex.bind('cmd+g>c', 'client.tab.new')
 rex.bind('cmd+g>z', 'pane.zoom')
 rex.bind('cmd+g>x', 'pane.close')
+

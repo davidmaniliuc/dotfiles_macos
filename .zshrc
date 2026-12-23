@@ -61,4 +61,5 @@ source "/Users/david/.zsh-fzf-tab/fzf-tab.plugin.zsh"
 # Both Neovim and Claude Code shell out to these, so they belong on the system PATH.
 export PATH="$HOME/go/bin:$HOME/.local/bin:$PATH"
 
-. "$HOME/.config/laravel-cli/env.sh"
+# Blood toolchain
+export PATH="$HOME/.blood/bin:$PATH"
